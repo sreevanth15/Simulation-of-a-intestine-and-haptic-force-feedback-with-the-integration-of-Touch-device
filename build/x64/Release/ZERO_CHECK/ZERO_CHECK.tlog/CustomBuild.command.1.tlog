@@ -1,0 +1,10 @@
+^C:\USERS\VANTH\DESKTOP\TDCR CODES\SREE_TOUCH\BUILD\CMAKEFILES\01D7A76C5EB39497B4FE63701A322C76\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/vanth/Desktop/TDCR Codes/sree_touch" "-BC:/Users/vanth/Desktop/TDCR Codes/sree_touch/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/circle_motor_control.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

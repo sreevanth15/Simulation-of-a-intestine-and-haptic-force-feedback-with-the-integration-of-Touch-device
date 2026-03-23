@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\vanth\Desktop\TDCR Codes\sree_touch\build\CMakeFiles\01d7a76c5eb39497b4fe63701a322c76\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B59F1941-6E14-3FFC-B32B-F673F3CAA570}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,7 @@
+C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/CMakeFiles/circle_motor_control.dir
+C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/CMakeFiles/haptic_master.dir
+C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/CMakeFiles/test_motor_simple.dir
+C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/CMakeFiles/scan_motor.dir
+C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/CMakeFiles/haptic_intestine.dir
+C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/vanth/Desktop/TDCR Codes/sree_touch/build/CMakeFiles/ZERO_CHECK.dir

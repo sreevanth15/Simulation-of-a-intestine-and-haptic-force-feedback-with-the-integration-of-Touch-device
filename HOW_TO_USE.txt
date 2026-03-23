@@ -1,0 +1,137 @@
+================================================================================
+CIRCLE MOTOR CONTROL - HOW TO USE
+================================================================================
+
+BUILD AND RUN
+================================================================================
+
+1. BUILD THE PROGRAM:
+   
+   build_standalone.bat
+
+   This creates:
+   - build\Release\circle_motor_control.exe  (main program)
+   - build\Release\scan_motor.exe            (motor scanner)
+   - build\Release\test_motor_simple.exe     (motor test)
+
+2. FIND YOUR MOTOR (first time only):
+   
+   cd build\Release
+   scan_motor.exe
+
+   Example output: "Found motor: COM3, ID=1, Baudrate=57600, Model=1060"
+
+3. RUN THE PROGRAM:
+
+   run.bat
+
+   OR manually:
+   cd build\Release
+   circle_motor_control.exe
+
+4. USE THE PROGRAM:
+
+   - Touch device will auto-detect
+   - Move Touch device stylus to any surface
+   - On first touch, position is auto-centered
+   - Move inside the blue 50mm circle
+   - Motor will rotate to match the angle
+
+   Visual Display:
+   - Blue circle  = 50mm reference circle
+   - White dot    = Touch device position
+   - Yellow line  = Calculated angle
+   - Red dot      = Motor position
+
+   Console shows:
+   [Info] Angle: 45.2°  Radius: 32.5mm  Motor: 512
+
+
+TROUBLESHOOTING
+================================================================================
+
+1. "Failed to initialize Touch device"
+   - Check USB connection
+   - Verify OpenHaptics drivers installed
+   - Unplug and replug device
+
+2. "Failed to open port COM3"
+   - Motor on different port: run scan_motor.exe
+   - Port in use: close other programs (e.g., diagnostic.exe)
+   - Check U2D2 USB connection
+
+3. "Failed to ping motor ID 1"
+   - Motor power off: check power supply
+   - Wrong ID: run scan_motor.exe
+   - Cable disconnected
+
+4. Motor doesn't move
+   - Check power supply (12V for XM430)
+   - Run test_motor_simple.exe to test basic connectivity
+   - Verify torque is enabled (automatic in code)
+
+
+MOTOR CONFIGURATION
+================================================================================
+
+Default settings (in circle_motor_control.cpp):
+   COM Port:  COM3
+   Baudrate:  57600
+   Motor ID:  1
+   Protocol:  2.0
+
+To change these, edit src/circle_motor_control.cpp:
+   const char* DEVICE_NAME = "COM3";
+   const int BAUDRATE = 57600;
+   const int MOTOR_ID = 1;
+
+Then rebuild:
+   cd build
+   cmake --build . --config Release
+
+
+FILES IN THIS PROJECT
+================================================================================
+
+Main Files:
+   src/circle_motor_control.cpp  - Main program (visualization + motor control)
+   src/scan_motor.cpp            - Motor scanner utility
+   src/test_motor_simple.cpp     - Basic motor test
+
+Build/Run Scripts:
+   build_standalone.bat          - Build script
+   run.bat                       - Run script
+
+Configuration:
+   CMakeLists.txt                - Build configuration
+   package.xml                   - Package metadata
+   README.md                     - Full documentation
+   HOW_TO_USE.txt                - This file
+
+
+SYSTEM REQUIREMENTS
+================================================================================
+
+Hardware:
+   - 3D Systems Touch haptic device (Touch, Touch X, Phantom Omni)
+   - Dynamixel motor (XM430-W350 or compatible)
+   - U2D2 or USB2Dynamixel adapter
+   - Windows 10/11
+
+Software:
+   - OpenHaptics SDK 3.5.0 (C:/OpenHaptics/Developer/3.5.0)
+   - Dynamixel SDK (C:/ros2_ws/src/DynamixelSDK)
+   - Visual Studio 2022 with C++ tools
+   - CMake 3.10+
+
+
+SUPPORT
+================================================================================
+
+For issues:
+1. Run scan_motor.exe to verify motor connection
+2. Run test_motor_simple.exe to test motor
+3. Check console output for error messages
+4. See README.md for detailed documentation
+
+================================================================================
